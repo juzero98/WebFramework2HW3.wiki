@@ -25,4 +25,7 @@
 ## 2-3. Update(PUT)
 
 ## 2-4. Delete(DELETE)
-
+![image](https://user-images.githubusercontent.com/55425596/85277940-3211c500-b4bf-11ea-8c27-29b3a976be8b.png)
+-> id=11인 Product 삭제
+![image](https://user-images.githubusercontent.com/55425596/85278010-49e94900-b4bf-11ea-941d-bc5a4383cfd6.png)
+-> 전체 Product 조회 결과, id=11인 Product가 삭제됐음을 알 수 있음
