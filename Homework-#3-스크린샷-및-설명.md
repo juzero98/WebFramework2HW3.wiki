@@ -1,4 +1,4 @@
-# 1. URL Mapping 정보 (Spring Boot의 actuator 사용)
+# 1. URL Mapping 정보 ##(Spring Boot의 actuator 사용)
 ![image](https://user-images.githubusercontent.com/55425596/85276770-4d7bd080-b4bd-11ea-9ecd-cbbf49330c09.png)
 ![image](https://user-images.githubusercontent.com/55425596/85276792-566ca200-b4bd-11ea-8b5b-7cb8ec99c325.png)
 ![image](https://user-images.githubusercontent.com/55425596/85276818-5cfb1980-b4bd-11ea-88d1-f5472fdc9b84.png)
@@ -9,8 +9,18 @@
 
 # 2. API method
 ## 2-1. Create/Add(POST)
+![image](https://user-images.githubusercontent.com/55425596/85277380-4e613200-b4be-11ea-8483-dff5002fd494.png)
+![image](https://user-images.githubusercontent.com/55425596/85277416-5a4cf400-b4be-11ea-8272-32720d62a46b.png)
 
 ## 2-2. Retrieve/Get(GET)
+### 2-2-1) Get full list of products
+![image](https://user-images.githubusercontent.com/55425596/85277110-d561da80-b4bd-11ea-92cb-01c2b8cf169f.png)
+
+### 2-2-2) Get details of products with id=N
+![image](https://user-images.githubusercontent.com/55425596/85277146-e4488d00-b4bd-11ea-8d67-5f2abea3a2ec.png)
+
+### 2-2-3) Fetch all products of a category
+![image](https://user-images.githubusercontent.com/55425596/85277600-9ed88f80-b4be-11ea-96fa-9802bbbdee59.png)
 
 ## 2-3. Update(PUT)
 
